@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+qdrant-client
+httpx
+python-dotenv
+pydantic-settings
+apscheduler>=3.10,<4
+pytest
